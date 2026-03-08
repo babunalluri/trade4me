@@ -1,0 +1,22 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+torch>=2.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# ── Indian market data feed ───────────────────────────────────────────────────
+yfinance>=0.2.38              # NSE/BSE OHLCV via Yahoo Finance (free, no auth)
+pyarrow>=14.0                 # Parquet caching of downloaded bars
+
+# ── Optional: Zerodha Kite Connect (live trading / premium data) ──────────────
+# kiteconnect>=5.0.1          # pip install kiteconnect
+#                             # Set env vars: KITE_API_KEY, KITE_ACCESS_TOKEN
+
+# ── Development / testing ─────────────────────────────────────────────────────
+pytest>=7.4
+pytest-cov>=4.1
+ruff>=0.4
+
+# ── Notebook / visualisation (optional) ──────────────────────────────────────
+# jupyter>=1.0
+# matplotlib>=3.7
+# seaborn>=0.12

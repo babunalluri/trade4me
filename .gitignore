@@ -1,0 +1,56 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+*.pyo
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Model weights & checkpoints ──────────────────────────────────────────────
+runs/weights/*.pt
+runs/weights/*.pth
+runs/weights/*.ckpt
+runs/weights/*.summary.json
+runs/training/
+runs/auto/
+runs/consensus/
+runs/setup_report.json
+*.pth
+*.ckpt
+
+# ── Configs (generated — not handwritten ones) ────────────────────────────────
+# configs/*.json         # uncomment to ignore generated experiment configs
+
+# ── Data (large files) ───────────────────────────────────────────────────────
+data/downloaded/
+data/*.csv
+data/*.parquet
+data/*.h5
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Coverage ─────────────────────────────────────────────────────────────────
+.coverage
+htmlcov/
+.pytest_cache/
